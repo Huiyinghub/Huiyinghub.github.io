@@ -11,5 +11,5 @@
 - 科大讯飞 Entreprise technologique : [科大讯飞 iFLYTEK](https://www.iflytek.com/)
 - 小红书运营 Gestionnaire de contenu sur Rednote : [小红书 Xiaohongshu](https://www.xiaohongshu.com/)
 - 拉夫劳伦 Maison de mode: [拉夫劳伦 Ralph Lauren](https://www.ralphlauren.fr/) 
-## *📄了解更多信息 ？- En savoir plus sur moi ？*
+## *📄了解更多 ？- En savoir plus ？*
 [ 点击这里 🔗 – Cliquez ici 🔗](https://www.linkedin.com/in/huiying-wang-7547993a1)
