@@ -1,6 +1,6 @@
 # 王慧盈 Huiying Wang
-你好! Bonjour ! Hello !🎉
-(**返回我的课程 Mes Cours actuels** https://huiyinghub.github.io/)
+**你好! Bonjour ! Hello !🎉**
+*(我的课程 Mes Cours actuels https://huiyinghub.github.io/)*
 ## 📚教育背景 — Mes études
 - 本科 Licence : [河南师范大学 Henan Normal University](https://www.htu.edu.cn/)
 - 硕士 Premier Master : [吉林外国语大学 Jilin International Studies University](https://www.jisu.edu.cn/)
